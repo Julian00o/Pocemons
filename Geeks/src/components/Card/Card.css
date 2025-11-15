@@ -1,0 +1,28 @@
+.PocemonsCard {
+  display: inline-block;
+  margin: 15px;
+}
+.SuperBoss {
+  background-color: lightblue;
+  border-radius: 15px;
+  padding: 15px;
+  width: 150px;
+}
+
+.DivBoss {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.PocemonsImage {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+.PocemonsText {
+	color: black;
+  text-transform: capitalize;
+  text-align: center;
+}
+
